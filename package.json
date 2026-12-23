@@ -1,0 +1,53 @@
+{
+  "name": "dsh-kylin-installer-fix",
+  "version": "1.0.0",
+  "description": "检查并修复银河麒麟桌面 V10（arm64）图形安装器卡在「安装中」的问题：用内置修复包把 kylin-installer 与 libkysdk 依赖升级到 2.0.2.2 修复版。",
+  "type": "module",
+  "main": "./index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/777676773/dsh-kylin-installer-fix.git"
+  },
+  "homepage": "https://github.com/777676773/dsh-kylin-installer-fix#readme",
+  "bugs": {
+    "url": "https://github.com/777676773/dsh-kylin-installer-fix/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "assets",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "kylin",
+    "麒麟",
+    "kylin-installer",
+    "installer",
+    "arm64",
+    "fix"
+  ],
+  "author": "777676773",
+  "license": "MIT"
+}

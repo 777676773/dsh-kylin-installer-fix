@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "麒麟安装器修复（卡在安装中）",
+    "description": "检查银河麒麟桌面 V10（arm64）的图形安装器（kylin-installer）是否因旧版依赖问题卡在「安装中」。修复时会请求管理员授权（pkexec），用插件内置的 9 个官方 deb 包把安装器与 libkysdk 依赖升级到 2.0.2.2 修复版；检测本身不改动系统。仅支持银河麒麟 arm64，需要 apt/dpkg，修复过程无需联网。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kylin installer hang fix",
+    "description": "Checks whether the graphical installer (kylin-installer) on Kylin Desktop V10 (arm64) is an old build that can hang at \"Installing\". The fix asks for administrator authorization (pkexec) and upgrades the installer and its libkysdk dependencies to the 2.0.2.2 fixed set using 9 official deb packages bundled with the plugin; checking alone changes nothing. Kylin arm64 with apt/dpkg only, and the fix needs no network access.",
+    "detail": "docs/DETAIL.md"
+  }
+}

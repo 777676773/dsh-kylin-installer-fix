@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-kylin-installer-fix
+      name: dsh-kylin-installer-fix
+      config: {}
